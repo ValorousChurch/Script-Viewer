@@ -54,7 +54,7 @@ export function usePlanDetails(
 
     return plan.value.planVersion === "NONE"
       ? "** PLAN IS UNFINALIZED **"
-      : `** INFORMATION ${plan.value.planVersion} **`;
+      : `** INFORMATION ${plan.value.planVersion.toUpperCase()} **`;
   });
   const titleText = computed(() => {
     if (!plan.value) {
